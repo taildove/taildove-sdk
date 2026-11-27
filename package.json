@@ -1,11 +1,11 @@
 {
   "name": "taildove",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official TypeScript SDK for the Taildove email marketing and transactional API",
   "homepage": "https://docs.taildove.com/typescript-sdk",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Taildove/taildove-sdk.git"
+    "url": "https://github.com/taildove/taildove-sdk.git"
   },
   "bugs": {
     "email": "hello@taildove.com"
