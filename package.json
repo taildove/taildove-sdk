@@ -1,0 +1,54 @@
+{
+  "name": "taildove",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for the Taildove email marketing and transactional API",
+  "homepage": "https://docs.taildove.com/typescript-sdk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Taildove/taildove-sdk.git"
+  },
+  "bugs": {
+    "email": "hello@taildove.com"
+  },
+  "keywords": [
+    "taildove",
+    "email",
+    "email-marketing",
+    "transactional-email",
+    "sdk",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check-types": "tsc --noEmit",
+    "test": "node --import tsx --test src/client.test.ts",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
